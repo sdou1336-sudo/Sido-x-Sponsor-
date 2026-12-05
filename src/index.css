@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cairo", "IBM Plex Sans Arabic", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans Arabic", "Cairo", system-ui, sans-serif;
+  --color-obsidian: #08080a;
+  --color-charcoal: #121216;
+  --color-graphite: #1a1a20;
+  --color-gold: #d4af37;
+  --color-gold-bright: #facc15;
+  --color-gold-soft: #fde047;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #08080a;
+    color: #ffffff;
+    direction: rtl;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
